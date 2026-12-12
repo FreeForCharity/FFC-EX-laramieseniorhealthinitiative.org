@@ -1,0 +1,30 @@
+{
+  "domain": "laramieseniorhealthinitiative.org",
+  "charityName": "Laramie Senior Health Initiative",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "",
+  "requesterGitHubUsername": "Xuehong-pdx",
+  "technicalPocGitHubUsername": "Xuehong-pdx",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "laramieseniorhealthinitiative@gmail.com",
+    "phone": "307-760-3579",
+    "address": "1668 N. 28th St., Laramie, WY 82072, Laramie, WY",
+    "ein": "43-2614173",
+    "irsStatus": "Not yet / pending (pre-501(c)(3))",
+    "guideStarProfileUrl": "",
+    "guideStarDirectProfileUrl": "",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/LaramieSeniorHealthInitiative",
+      "linkedin: https://www.linkedin.com/company/laramie-senior-health-initiative/"
+    ],
+    "mission": "We provide research-based physical fitness programs for older adults.",
+    "donationUrl": "",
+    "volunteerUrl": ""
+  },
+  "leadership": [],
+  "generatedUtc": "2026-12-12T12:39:47.3375524Z",
+  "pendingFields": ["donationUrl", "volunteerUrl", "guidestar", "team"],
+  "pendingRendered": true
+}
