@@ -311,7 +311,7 @@ export const siteConfig: SiteConfig = {
   },
   // No parentOrg: FFC *supports* this site (see supportedBy above); the site is
   // not "a project of" FFC. Set parentOrg only for a genuine fiscal sponsor.
-  taxStatusLabel: 'a pre-501(c)(3) nonprofit',
+  taxStatusLabel: '',
   sections: {
     showEndowment: true,
     showPrograms: true,
