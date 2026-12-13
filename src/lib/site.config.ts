@@ -52,7 +52,7 @@ export type PendingField =
   | 'social'
   | 'team'
   | 'donationUrl'
-  | 'volunteerUrl'
+//  | 'volunteerUrl'
 
 /** Visible text shown in place of a pending field. */
 export const PENDING_TEXT = 'Awaiting information from the charity'
@@ -75,7 +75,7 @@ export type SiteConfig = {
    * Absolute https URL of the charity's volunteer sign-up page. Empty falls
    * back to a `mailto:` to `contactEmail`. See `volunteerHref()`.
    */
-  volunteerUrl: string
+  // volunteerUrl: string
   /** Plain-language description used for the <meta description> tag. */
   description: string
   /**
@@ -256,8 +256,8 @@ export const siteConfig: SiteConfig = {
   tagline: 'Nonprofit Organization',
   mission: 'We provide research-based physical fitness programs for older adults.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
-  donationUrl: '',
-  volunteerUrl: '',
+  // donationUrl: '',
+  //volunteerUrl: '',
   description: 'We provide research-based physical fitness programs for older adults.',
   shortDescription: 'We provide research-based physical fitness programs for older adults.',
   // Bare origin only (drift-check enforced). The template deploys to the
@@ -318,7 +318,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['donationUrl', 'volunteerUrl', 'guidestar'],
+  // pending: ['', 'volunteerUrl', 'guidestar'],
 }
 
 /**
