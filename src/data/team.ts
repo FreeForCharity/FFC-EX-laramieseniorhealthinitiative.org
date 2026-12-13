@@ -18,7 +18,13 @@ export type TeamMember = {
   linkedinUrl?: string
 }
 
-export const team: TeamMember[] = []
+export const team: TeamMember[] = [
+  { name: 'Nancey Bryson', role: 'Treasurer' },
+  { name: 'Matt Gardner', role: 'President' },
+  { name: 'Teresa Jarvis', role: 'Secretary' },
+  { name: 'Deborah Reed', role: 'Director' },
+  { name: 'Theresa Williams', role: 'Director' },
+]
 
 // `team` is assembled from a fixed list of JSON imports, so its length never
 // drops to 0 when a fork blanks those JSON files (rather than deleting entries).
