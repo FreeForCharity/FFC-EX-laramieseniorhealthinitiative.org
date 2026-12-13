@@ -166,6 +166,17 @@ describe('Candid seal and direct link', () => {
     expect(screen.getByText(DIRECT_LINK_TEXT).closest('a')).toHaveAttribute('href', DIRECT)
   })
 
+  it('shows the status note under the direct link, and no note without the link', () => {
+    const note = 'Pending full 501(c)(3) status'
+    asCharitySite({ guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: DIRECT, note } })
+    const { unmount } = render(<Footer />)
+    expect(screen.getByText(note)).toBeInTheDocument()
+    unmount()
+    asCharitySite({ guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: '', note } })
+    render(<Footer />)
+    expect(screen.queryByText(note)).not.toBeInTheDocument()
+  })
+
   it('hides both, with no placeholder, when the charity has no profile (not pending)', () => {
     asCharitySite({ guidestar: { sealUrl: '', profileUrl: '   ', directProfileUrl: '' } })
     const { container } = render(<Footer />)
@@ -205,7 +216,7 @@ describe('pending donation and volunteer pages', () => {
     asCharitySite({ volunteerUrl: '', pending: ['volunteerUrl'] })
     const { container } = render(<Volunteer />)
     expect(placeholders(container)).toHaveLength(1)
-    expect(screen.getByRole('link', { name: 'Volunteer' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Email us to volunteer' })).toHaveAttribute(
       'href',
       expect.stringMatching(/^mailto:hello@riverbend-pantry\.example\?subject=/)
     )

@@ -43,6 +43,7 @@ const Footer: React.FC = () => {
   const guidestarProfileUrl = siteConfig.guidestar.profileUrl.trim()
   const guidestarSealUrl = siteConfig.guidestar.sealUrl.trim()
   const guidestarDirectUrl = siteConfig.guidestar.directProfileUrl.trim()
+  const guidestarNote = siteConfig.guidestar.note?.trim() ?? ''
   // Trim so whitespace-only config behaves like empty (link/clause self-hides).
   const taxStatusLabel = siteConfig.taxStatusLabel.trim()
   // Same predicate the Events section uses to self-hide, so the quick-link
@@ -102,6 +103,9 @@ const Footer: React.FC = () => {
                   strokeWidth={2}
                 />
               </Link>
+            )}
+            {guidestarDirectUrl && guidestarNote && (
+              <p className={PENDING_NOTE_CLASS}>{guidestarNote}</p>
             )}
 
             {/* A pending EIN shows the placeholder; an empty, non-pending EIN
