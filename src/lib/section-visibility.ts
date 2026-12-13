@@ -1,5 +1,6 @@
 import { isPending, isSupportingOrgSite, siteConfig } from '@/lib/site.config'
 import { configuredTeam } from '@/data/team'
+import { programs } from '@/data/programs'
 import { results } from '@/data/results'
 import { configuredTestimonials, type Testimonial } from '@/data/testimonials'
 
@@ -62,4 +63,13 @@ export function resultsSectionVisible(): boolean {
 export function visibleTestimonials(): Testimonial[] {
   const own = isSupportingOrgSite()
   return configuredTestimonials.filter((t) => own || !t.supportingOrgOnly)
+}
+
+/**
+ * Whether anything renders at `/#programs`: the supporting organization's
+ * Our-Programs section, or this charity's own programs (src/data/programs.ts).
+ * Header, footer and hero links key off this so they never point at nothing.
+ */
+export function programsAnchorVisible(): boolean {
+  return programsSectionVisible() || (!isSupportingOrgSite() && programs.length > 0)
 }

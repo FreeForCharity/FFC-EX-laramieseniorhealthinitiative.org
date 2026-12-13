@@ -2,6 +2,7 @@ import React from 'react'
 import { render, screen } from '@testing-library/react'
 import Hero from '../../../src/components/home-page/Hero'
 import { siteConfig } from '@/lib/site.config'
+import { programs } from '@/data/programs'
 import {
   asCharitySite,
   asSupporterSite,
@@ -38,8 +39,13 @@ describe('Hero', () => {
     expect(screen.getByRole('heading', { level: 1 }).textContent).toContain(CHARITY.name)
     expect(screen.getByText(CHARITY.shortDescription as string)).toBeInTheDocument()
     expect(container.textContent).not.toMatch(/Free For Charity|Connecting Students/)
-    // The Programs section does not render on a charity site, so neither may
-    // the button that scrolls to it.
-    expect(screen.queryByRole('link', { name: 'Our Programs' })).toBeNull()
+    // The Programs button shows only when the charity lists its own programs
+    // (src/data/programs.ts), which render at #programs.
+    const programsLink = screen.queryByRole('link', { name: 'Our Programs' })
+    if (programs.length > 0) {
+      expect(programsLink).toHaveAttribute('href', '#programs')
+    } else {
+      expect(programsLink).toBeNull()
+    }
   })
 })
