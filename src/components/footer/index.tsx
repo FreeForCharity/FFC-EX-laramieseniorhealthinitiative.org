@@ -104,9 +104,10 @@ const Footer: React.FC = () => {
                 />
               </Link>
             )}
-            {guidestarDirectUrl && guidestarNote && (
-              <p className={PENDING_NOTE_CLASS}>{guidestarNote}</p>
+            {guidestarNote && !guidestarDirectUrl && (
+              <p className="font-[500] text-[1.375rem]">GuideStar / Candid Profile</p>
             )}
+            {guidestarNote && <p className={PENDING_NOTE_CLASS}>{guidestarNote}</p>}
 
             {/* A pending EIN shows the placeholder; an empty, non-pending EIN
                 (the charity has none) drops the line rather than print "EIN:". */}

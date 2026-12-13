@@ -154,8 +154,9 @@ export type SiteConfig = {
     profileUrl: string
     directProfileUrl: string
     /**
-     * Optional short status shown under the direct-link button, e.g. while the
-     * charity's IRS determination is still pending. Empty or absent shows none.
+     * Optional short status, e.g. while the charity's IRS determination is
+     * still pending. Shown under the direct-link button, or with a "GuideStar /
+     * Candid Profile" heading when there is no link yet. Empty shows none.
      */
     note?: string
   }
@@ -308,7 +309,9 @@ export const siteConfig: SiteConfig = {
   guidestar: {
     sealUrl: '',
     profileUrl: '',
-    directProfileUrl: 'https://www.guidestar.org/profile/43-2614173',
+    // No Candid profile yet (guidestar.org/profile/43-2614173 is a 404 on
+    // 2026-12-13): the footer shows the note alone until one exists.
+    directProfileUrl: '',
     note: 'Pending full 501(c)(3) status',
   },
   supportedBy: {
