@@ -19,25 +19,11 @@ export type TeamMember = {
 }
 
 export const team: TeamMember[] = [
-  {
-    name: 'Matthew Gardner',
-    role: 'Board Chair / President',
-    linkedinUrl: 'https://www.linkedin.com/in/matthew-gardner-293b1b265',
-  },
-  {
-    name: 'Teresa Jarvis',
-    role: 'Board Secretary',
-    linkedinUrl: 'https://www.linkedin.com/in/teresa-jarvis-5948594b',
-  },
-  {
-    name: 'Nancy Bryson',
-    role: 'Board Treasurer',
-    linkedinUrl: 'https://www.linkedin.com/in/nancybryson',
-  },
-  { name: 'Deborah Reed', role: 'Board Member' },
-  { name: 'Theresa Williams', role: 'Board Member' },
-  { name: 'Sarah Froehlich', role: 'Applicant Contact' },
-  { name: 'Xuehong Liu', role: 'Technical Contact' },
+  { name: 'Nancey Bryson', role: 'Treasurer' },
+  { name: 'Matt Gardner', role: 'President' },
+  { name: 'Teresa Jarvis', role: 'Secretary' },
+  { name: 'Deborah Reed', role: 'Director' },
+  { name: 'Theresa Williams', role: 'Director' },
 ]
 
 // `team` is assembled from a fixed list of JSON imports, so its length never

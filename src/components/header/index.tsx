@@ -104,13 +104,13 @@ const Header: React.FC = () => {
               >
                 <Link href="/" onClick={handleLinkClick} className="block">
                   <Image
-                    src={assetPath('/Images/logo.webp')}
+                    src={assetPath('/Images/logo.png')}
                     alt={siteConfig.name}
-                    width={686}
-                    height={234}
+                    width={462}
+                    height={480}
                     priority
                     className={`w-auto max-w-none object-contain transition-all duration-300 ${
-                      isScrolled ? 'h-7' : 'h-11'
+                      isScrolled ? 'h-10' : 'h-14'
                     }`}
                   />
                 </Link>
