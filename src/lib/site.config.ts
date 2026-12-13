@@ -256,7 +256,7 @@ export const siteConfig: SiteConfig = {
   tagline: 'Stronger seniors, brighter tomorrow',
   mission: 'We provide research-based physical fitness programs for older adults.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
-  donationUrl: '',
+  donationUrl: 'https://www.gofundme.com/f/stronger-seniors-brighter-tomorrows',
   volunteerUrl: '',
   description: 'We provide research-based physical fitness programs for older adults.',
   shortDescription: 'Help keep senior wellness alive in Laramie',
@@ -327,7 +327,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['donationUrl', 'volunteerUrl', 'guidestar'],
+  pending: ['guidestar'],
 }
 
 /**
