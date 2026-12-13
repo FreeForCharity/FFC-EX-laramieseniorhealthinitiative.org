@@ -44,11 +44,10 @@ describe('Header component', () => {
     expect(buttons.length).toBeGreaterThan(0)
   })
 
-  it('should have search functionality button', () => {
+  it('should not render a search control (the site has no search)', () => {
     render(<Header />)
-    const buttons = screen.getAllByRole('button')
-    // Should have at least menu and search buttons
-    expect(buttons.length).toBeGreaterThanOrEqual(2)
+    expect(screen.queryByRole('button', { name: /search/i })).not.toBeInTheDocument()
+    expect(screen.queryByRole('textbox', { name: /search/i })).not.toBeInTheDocument()
   })
 
   it('should not have accessibility violations', async () => {

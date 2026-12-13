@@ -14,6 +14,13 @@
   --ffc-radius-xl: 20px;
 }
 
+/* The header is fixed (55px once scrolled), so an in-page #anchor jump would
+   otherwise land the section title underneath it. Offset every anchor jump
+   by the header height plus a little breathing room. */
+html {
+  scroll-padding-top: 72px;
+}
+
 /* Smooth in-page scrolling only for visitors who have not asked for reduced
    motion. Kept out of the reduced-motion block below on purpose: an `html`
    rule outranks that block's `*` selector, so a smooth rule here would win
