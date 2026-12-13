@@ -67,7 +67,7 @@ const CharityHeroBackground = () => {
           <div className="relative w-full h-full">
             <Image
               src={assetPath('/Images/figma-hero-img.webp')}
-              alt={`${siteConfig.name} community`}
+              alt={`${siteConfig.name} logo: older adults lifting weights in front of mountains`}
               fill
               className="object-contain"
               priority
