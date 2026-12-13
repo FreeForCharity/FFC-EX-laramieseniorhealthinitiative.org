@@ -1,5 +1,6 @@
 import React from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { programDetails } from '@/data/program-details'
 import { isSupportingOrgSite, publishedPhone } from '@/lib/site.config'
 
@@ -87,6 +88,11 @@ const ProgramDetails = () => {
             </p>
           )}
           <p className="mt-[16px] text-center text-[1rem] italic lato-font">{d.support.taxNote}</p>
+          <p className="mt-[16px] text-center text-[1.125rem] lato-font">
+            <Link href="/flyers" className="underline font-[600]">
+              See and share our flyers
+            </Link>
+          </p>
         </div>
       </div>
       <div className="w-[95%] mt-[50px] mx-auto border border-[#2B627B]"></div>
