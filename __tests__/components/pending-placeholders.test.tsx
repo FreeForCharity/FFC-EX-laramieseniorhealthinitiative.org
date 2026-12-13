@@ -166,6 +166,20 @@ describe('Candid seal and direct link', () => {
     expect(screen.getByText(DIRECT_LINK_TEXT).closest('a')).toHaveAttribute('href', DIRECT)
   })
 
+  it('shows the status note under the direct link, or under a heading with no link', () => {
+    const note = 'Pending full 501(c)(3) status'
+    asCharitySite({ guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: DIRECT, note } })
+    const { unmount } = render(<Footer />)
+    expect(screen.getByText(note)).toBeInTheDocument()
+    expect(screen.queryByText('GuideStar / Candid Profile')).not.toBeInTheDocument()
+    unmount()
+    asCharitySite({ guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: '', note } })
+    const second = render(<Footer />)
+    expect(screen.getByText(note)).toBeInTheDocument()
+    expect(screen.getByText('GuideStar / Candid Profile')).toBeInTheDocument()
+    expect(second.container.innerHTML).not.toContain('guidestar.org')
+  })
+
   it('hides both, with no placeholder, when the charity has no profile (not pending)', () => {
     asCharitySite({ guidestar: { sealUrl: '', profileUrl: '   ', directProfileUrl: '' } })
     const { container } = render(<Footer />)
@@ -205,7 +219,7 @@ describe('pending donation and volunteer pages', () => {
     asCharitySite({ volunteerUrl: '', pending: ['volunteerUrl'] })
     const { container } = render(<Volunteer />)
     expect(placeholders(container)).toHaveLength(1)
-    expect(screen.getByRole('link', { name: 'Volunteer' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Email us to volunteer' })).toHaveAttribute(
       'href',
       expect.stringMatching(/^mailto:hello@riverbend-pantry\.example\?subject=/)
     )

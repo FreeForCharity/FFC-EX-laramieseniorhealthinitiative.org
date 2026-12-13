@@ -48,7 +48,8 @@ describe('Volunteer-with-Us', () => {
   it('emails the charity when it has no volunteer page', () => {
     asCharitySite({ volunteerUrl: '' })
     render(<Volunteer />)
-    const link = screen.getByRole('link', { name: 'Volunteer' })
+    // The label says it opens an email, so nobody waits on a page that never loads.
+    const link = screen.getByRole('link', { name: 'Email us to volunteer' })
     expect(link.getAttribute('href')).toMatch(
       new RegExp(`^mailto:${CHARITY.contactEmail}\\?subject=`)
     )

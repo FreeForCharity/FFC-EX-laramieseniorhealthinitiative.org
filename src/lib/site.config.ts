@@ -149,7 +149,17 @@ export type SiteConfig = {
    * its own Candid profile (never copy another organization's), and list
    * 'guidestar' in `pending` if one is coming.
    */
-  guidestar: { sealUrl: string; profileUrl: string; directProfileUrl: string }
+  guidestar: {
+    sealUrl: string
+    profileUrl: string
+    directProfileUrl: string
+    /**
+     * Optional short status, e.g. while the charity's IRS determination is
+     * still pending. Shown under the direct-link button, or with a "GuideStar /
+     * Candid Profile" heading when there is no link yet. Empty shows none.
+     */
+    note?: string
+  }
   /**
    * Permanent attribution to the supporting organization (FFC). Drives the
    * always-rendered "Supported by" clause in the footer bottom bar and the
@@ -299,7 +309,10 @@ export const siteConfig: SiteConfig = {
   guidestar: {
     sealUrl: '',
     profileUrl: '',
+    // No Candid profile yet (guidestar.org/profile/43-2614173 is a 404 on
+    // 2026-12-13): the footer shows the note alone until one exists.
     directProfileUrl: '',
+    note: 'Pending full 501(c)(3) status',
   },
   supportedBy: {
     name: 'Free For Charity',
@@ -327,7 +340,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['guidestar'],
+  pending: [],
 }
 
 /**
