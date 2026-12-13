@@ -3,7 +3,7 @@ import './globals.css'
 import Header from './../components/header'
 import Footer from './../components/footer'
 import CookieConsent from './../components/cookie-consent'
-import GoogleTagManager from './../components/google-tag-manager'
+
 import { siteConfig, siteUrl, twitterSite, cardDescription } from '@/lib/site.config'
 import { assetPath } from '@/lib/assetPath'
 import { openSans, lato, faustina } from '@/lib/fonts'
@@ -129,7 +129,7 @@ export default function RootLayout({
             visitor's IP. A universal opt-out signal (GPC) or the footer
             control denies advertising everywhere, and can only tighten. See src/lib/consent-mode.ts. */}
         <script dangerouslySetInnerHTML={{ __html: CONSENT_MODE_BOOTSTRAP }} />
-        <GoogleTagManager />
+        {/* experiment: GTM off */}
       </head>
       <body
         className={['antialiased', openSans.variable, lato.variable, faustina.variable].join(' ')}
