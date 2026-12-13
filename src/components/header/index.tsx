@@ -106,8 +106,8 @@ const Header: React.FC = () => {
                   <Image
                     src={assetPath('/Images/logo.png')}
                     alt={siteConfig.name}
-                    width={250}
-                    height={231}
+                    width={462}
+                    height={480}
                     priority
                     className={`w-auto max-w-none object-contain transition-all duration-300 ${
                       isScrolled ? 'h-10' : 'h-14'
