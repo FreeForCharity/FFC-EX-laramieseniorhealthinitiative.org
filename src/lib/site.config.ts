@@ -253,13 +253,13 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'Laramie Senior Health Initiative',
-  tagline: 'Nonprofit Organization',
+  tagline: 'Stronger seniors, brighter tomorrow',
   mission: 'We provide research-based physical fitness programs for older adults.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
   donationUrl: '',
   volunteerUrl: '',
   description: 'We provide research-based physical fitness programs for older adults.',
-  shortDescription: 'We provide research-based physical fitness programs for older adults.',
+  shortDescription: 'Help keep senior wellness alive in Laramie',
   // Bare origin only (drift-check enforced). The template deploys to the
   // GitHub Pages default URL; the /FFC-IN-FFC_Single_Page_Template subpath
   // comes from NEXT_PUBLIC_BASE_PATH, which siteUrl() folds in at build time.
@@ -267,7 +267,15 @@ export const siteConfig: SiteConfig = {
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
   contactEmail: 'laramieseniorhealthinitiative@gmail.com',
-  keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Laramie Senior Health Initiative'],
+  keywords: [
+    'nonprofit',
+    'senior fitness',
+    'strength and balance',
+    'older adults',
+    'Laramie',
+    'Wyoming',
+    'Laramie Senior Health Initiative',
+  ],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
@@ -278,13 +286,14 @@ export const siteConfig: SiteConfig = {
     },
   ],
   ein: '43-2614173',
+  foundingDate: '2026',
   phone: { display: '307-760-3579', tel: '3077603579' },
   addresses: [
     {
       label: 'Main Address',
-      lines: ['1668 N. 28th St., Laramie, WY 82072, Laramie, WY'],
+      lines: ['1668 N. 28th St.', 'Laramie, WY 82072'],
       mapUrl:
-        'https://www.google.com/maps/search/?api=1&query=1668%20N.%2028th%20St.%2C%20Laramie%2C%20WY%2082072%2C%20Laramie%2C%20WY',
+        'https://www.google.com/maps/search/?api=1&query=1668%20N.%2028th%20St.%2C%20Laramie%2C%20WY%2082072',
     },
   ],
   guidestar: {
@@ -302,7 +311,7 @@ export const siteConfig: SiteConfig = {
   },
   // No parentOrg: FFC *supports* this site (see supportedBy above); the site is
   // not "a project of" FFC. Set parentOrg only for a genuine fiscal sponsor.
-  taxStatusLabel: '',
+  taxStatusLabel: 'a pre-501(c)(3) nonprofit',
   sections: {
     showEndowment: true,
     showPrograms: true,
@@ -318,7 +327,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['donationUrl', 'volunteerUrl', 'guidestar', 'team'],
+  pending: ['donationUrl', 'volunteerUrl', 'guidestar'],
 }
 
 /**

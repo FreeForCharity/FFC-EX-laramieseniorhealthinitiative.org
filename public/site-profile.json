@@ -1,12 +1,12 @@
 {
   "schemaVersion": "ffc.site-profile.v1",
   "siteId": "https://freeforcharity.github.io",
-  "siteName": "Free For Charity",
+  "siteName": "Laramie Senior Health Initiative",
   "canonicalUrl": "https://freeforcharity.github.io",
   "organization": {
-    "name": "Free For Charity",
-    "ein": "46-2471893",
-    "nonprofitStatus": "https://schema.org/Nonprofit501c3"
+    "name": "Laramie Senior Health Initiative",
+    "ein": "43-2614173",
+    "nonprofitStatus": null
   },
   "supportedBy": {
     "name": "Free For Charity",
@@ -18,7 +18,7 @@
     "branch": "main"
   },
   "contacts": {
-    "primaryEmail": "clarkemoyer@freeforcharity.org",
+    "primaryEmail": "laramieseniorhealthinitiative@gmail.com",
     "vulnerabilityDisclosureUrl": "https://freeforcharity.github.io/vulnerability-disclosure-policy"
   },
   "profileEndpoints": {

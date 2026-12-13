@@ -13,6 +13,9 @@ import { render, screen } from '@testing-library/react'
 // so this test fails if the nav ever regresses to keying off `team.length`.
 // Declared before the Header/Footer imports (which read the data module at
 // module load) so they resolve the mock without relying on jest.mock hoisting.
+// These cases model a charity with no programs of its own (src/data/programs.ts
+// empty); the programs-present case is covered in Hero.test.tsx.
+jest.mock('@/data/programs', () => ({ programs: [] }))
 jest.mock('@/data/team', () => ({
   team: [{ name: 'Sample Member', role: 'Volunteer' }],
   configuredTeam: [],
