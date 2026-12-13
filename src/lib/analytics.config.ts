@@ -12,9 +12,14 @@
 export const analyticsConfig = {
   // Google Tag Manager container ID, e.g. 'GTM-ABC1234'. GTM is the umbrella
   // that can load the others, so this is the main one most sites set.
-  gtmId: 'GTM-TQ5H8HPR',
+  // This site's own container (created by FFC workflow 503, 2026-12-13). It
+  // carries the GA4 tag for property G-9C0PSGRFVJ on All Pages.
+  gtmId: 'GTM-KSP2JVMQ',
 
   // Google Analytics 4 measurement ID, e.g. 'G-ABC1234567'.
+  // Left as the placeholder on purpose: this site's GA4 property
+  // (G-9C0PSGRFVJ) already fires through the GTM container above, and setting
+  // it here too would load gtag a second time and count every page view twice.
   gaMeasurementId: 'G-XXXXXXXXXX',
 
   // Meta (Facebook) Pixel ID.
