@@ -19,7 +19,7 @@ export type TeamMember = {
 }
 
 export const team: TeamMember[] = [
-  { name: 'Nancey Bryson', role: 'Treasurer' },
+  { name: 'Nancy Bryson', role: 'Treasurer' },
   { name: 'Matt Gardner', role: 'President' },
   { name: 'Teresa Jarvis', role: 'Secretary' },
   { name: 'Deborah Reed', role: 'Director' },
