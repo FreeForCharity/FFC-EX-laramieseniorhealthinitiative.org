@@ -268,7 +268,8 @@ export const siteConfig: SiteConfig = {
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
   donationUrl: 'https://www.gofundme.com/f/stronger-seniors-brighter-tomorrows',
   volunteerUrl: '',
-  description: 'We provide research-based physical fitness programs for older adults.',
+  description:
+    'The LSHI mission is to help Laramie seniors stay strong, mobile and independent. The program is grounded in scientific research demonstrating the benefits of progressive resistance training for older adults, including improved muscular strength, preservation of bone density, reduced risk factors for falls, improved brain health, and greater physical independence and overall health.',
   shortDescription: 'Help keep senior wellness alive in Laramie',
   // Bare origin only (drift-check enforced). The template deploys to the
   // GitHub Pages default URL; the /FFC-IN-FFC_Single_Page_Template subpath
