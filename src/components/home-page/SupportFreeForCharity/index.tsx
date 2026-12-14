@@ -63,14 +63,14 @@ const Index = () => {
                 ? 'By donating you help drive our mission and allow us to support more charities with our Domain, Website, and other services.'
                 : `By donating you help drive ${siteConfig.name}'s mission.`}
             </p>
-            {/* Pointing hands image - flipped horizontally to point toward the form on the right */}
+            {/* Illustrated filler image until the charity supplies its own photo */}
             <div className="w-full flex justify-center lg:justify-end">
               <div className="relative w-full max-w-[400px] aspect-[578/386]">
                 <Image
                   src={assetPath('/Images/support-free-for-charity.webp')}
                   alt={`Support ${siteConfig.name}`}
                   fill
-                  className="object-contain scale-x-[-1]"
+                  className="object-contain"
                   loading="lazy"
                 />
               </div>
