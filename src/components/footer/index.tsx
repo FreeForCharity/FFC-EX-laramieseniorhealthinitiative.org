@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import { flyers } from '@/data/flyers'
 import { MANAGE_THIS_SITE_TEXT, manageThisSiteHref } from '@/lib/manage-this-site'
 import Link from 'next/link'
 import { FiMail, FiPhone, FiMapPin, FiArrowRight, FiLink2 } from 'react-icons/fi'
@@ -153,6 +154,7 @@ const Footer: React.FC = () => {
                 // donation / volunteer URL also shows its placeholder here.
                 { name: 'Donate', href: '/#donate', pending: isPending('donationUrl') },
                 { name: 'Volunteer', href: '/#volunteer', pending: isPending('volunteerUrl') },
+                ...(flyers.length > 0 ? [{ name: 'Flyers', href: '/flyers' }] : []),
                 ...(faqSectionVisible() ? [{ name: 'FAQ', href: '/#faq' }] : []),
                 ...(teamSectionVisible() ? [{ name: 'Team', href: '/#team' }] : []),
                 // FFC footer standard: every supported charity site links back
