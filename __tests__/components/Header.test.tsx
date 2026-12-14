@@ -44,6 +44,13 @@ describe('Header component', () => {
     expect(buttons.length).toBeGreaterThan(0)
   })
 
+  it('links to the Flyers page while the site has flyers', () => {
+    render(<Header />)
+    const links = screen.getAllByRole('link', { name: 'Flyers' })
+    expect(links.length).toBeGreaterThan(0)
+    for (const link of links) expect(link).toHaveAttribute('href', '/flyers')
+  })
+
   it('should not render a search control (the site has no search)', () => {
     render(<Header />)
     expect(screen.queryByRole('button', { name: /search/i })).not.toBeInTheDocument()

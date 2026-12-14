@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
+import { flyers } from '@/data/flyers'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import Image from 'next/image'
@@ -36,10 +37,12 @@ const ALL_MENU_ITEMS: MenuItem[] = [
   { label: 'Donate', path: '/#donate' },
   { label: 'FAQ', path: '/#faq' },
   { label: 'Team', path: '/#team' },
+  // A page of its own, not a home-page section: shown while any flyer exists.
+  { label: 'Flyers', path: '/flyers' },
 ]
-const SCROLL_SPY_SECTIONS = ALL_MENU_ITEMS.map((item) => item.path.replace('/#', '')).filter(
-  (section) => section !== 'hero'
-)
+const SCROLL_SPY_SECTIONS = ALL_MENU_ITEMS.filter((item) => item.path.startsWith('/#'))
+  .map((item) => item.path.replace('/#', ''))
+  .filter((section) => section !== 'hero')
 // The header shrinks once the page has scrolled this far.
 const SHRINK_AFTER = 50
 
@@ -59,6 +62,7 @@ const Header: React.FC = () => {
     if (item.path === '/#programs') return programsAnchorVisible()
     if (item.path === '/#faq') return faqSectionVisible()
     if (item.path === '/#team') return teamSectionVisible()
+    if (item.path === '/flyers') return flyers.length > 0
     return true
   })
 
@@ -67,6 +71,7 @@ const Header: React.FC = () => {
   }
 
   const isActive = (path: string) => {
+    if (!path.startsWith('/#')) return pathname === path || (pathname ?? '').startsWith(`${path}/`)
     // The menu links are sections of the home page, so on a policy page none
     // of them is where the visitor is.
     if (pathname !== '/') return false
