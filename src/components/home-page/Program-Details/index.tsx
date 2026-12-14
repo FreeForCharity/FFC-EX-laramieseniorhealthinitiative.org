@@ -28,7 +28,7 @@ const ProgramDetails = () => {
             alt={d.photo.alt}
             width={d.photo.width}
             height={d.photo.height}
-            className="mx-auto mb-[40px] rounded-[16px] w-full max-w-[440px] h-auto"
+            className="mx-auto mb-[40px] rounded-[16px] w-full max-w-[370px] h-auto"
             loading="lazy"
           />
         )}
