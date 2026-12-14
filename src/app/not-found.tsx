@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { siteConfig } from '@/lib/site.config'
+import TrailingSlashRedirect from '@/components/not-found/TrailingSlashRedirect'
 
 export const metadata: Metadata = {
   title: 'Page Not Found',
@@ -14,6 +15,7 @@ export default function NotFound() {
       className="pt-[130px] pb-[80px] min-h-[60vh] flex items-center"
       aria-labelledby="not-found-heading"
     >
+      <TrailingSlashRedirect />
       <div className="w-[90%] md:w-[80%] mx-auto text-center">
         <p className="text-[0.875rem] font-semibold tracking-widest text-[#0073e6] uppercase">
           404

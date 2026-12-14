@@ -4,7 +4,13 @@ import Header from './../components/header'
 import Footer from './../components/footer'
 import CookieConsent from './../components/cookie-consent'
 import GoogleTagManager from './../components/google-tag-manager'
-import { siteConfig, siteUrl, twitterSite, cardDescription } from '@/lib/site.config'
+import {
+  siteConfig,
+  siteUrl,
+  twitterSite,
+  cardDescription,
+  metaDescription,
+} from '@/lib/site.config'
 import { assetPath } from '@/lib/assetPath'
 import { openSans, lato, faustina } from '@/lib/fonts'
 import { AT_POLYFILL_JS } from '@/lib/at-polyfill'
@@ -22,7 +28,7 @@ export const metadata: Metadata = {
     default: defaultTitle,
     template: `%s | ${siteConfig.name}`,
   },
-  description: siteConfig.description,
+  description: metaDescription(),
   keywords: [...siteConfig.keywords],
   robots: {
     index: true,

@@ -85,6 +85,12 @@ export type SiteConfig = {
    */
   shortDescription: string
   /**
+   * Optional search-result description (the page's meta description). Keep it
+   * under about 155 characters so Google does not cut it off. Empty or
+   * missing = `description` is used.
+   */
+  metaDescription?: string
+  /**
    * Canonical production URL with no trailing slash.
    * Used by metadataBase, sitemap, and robots. The drift check verifies that
    * this is updated whenever public/CNAME points to a custom domain, and
@@ -271,6 +277,8 @@ export const siteConfig: SiteConfig = {
   description:
     'The LSHI mission is to help Laramie seniors stay strong, mobile and independent. The program is grounded in scientific research demonstrating the benefits of progressive resistance training for older adults, including improved muscular strength, preservation of bone density, reduced risk factors for falls, improved brain health, and greater physical independence and overall health.',
   shortDescription: 'Help keep senior wellness alive in Laramie',
+  metaDescription:
+    'Research-based strength training that helps Laramie seniors stay strong, mobile and independent.',
   // Bare origin only (drift-check enforced). The template deploys to the
   // GitHub Pages default URL; the /FFC-IN-FFC_Single_Page_Template subpath
   // comes from NEXT_PUBLIC_BASE_PATH, which siteUrl() folds in at build time.
@@ -374,6 +382,11 @@ export function twitterSite(): string | undefined {
   const raw = siteConfig.twitterHandle.trim().replace(/^@+/, '')
   if (!raw) return undefined
   return `@${raw}`
+}
+
+/** Returns the search-result (meta) description, falling back to the page description. */
+export function metaDescription(): string {
+  return siteConfig.metaDescription?.trim() || siteConfig.description
 }
 
 /** Returns the OG/Twitter card description, falling back to the longer page description. */
