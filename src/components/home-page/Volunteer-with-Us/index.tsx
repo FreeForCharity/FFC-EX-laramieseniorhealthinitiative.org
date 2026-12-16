@@ -42,7 +42,7 @@ const index = () => {
         )}
 
         <Image
-          src={assetPath('/Images/Volunteer-with-Us.webp')}
+          src={assetPath('/Images/Volunteer-with-Us.png')}
           alt={`Volunteer with ${siteConfig.name}`}
           width={1083}
           height={607}
