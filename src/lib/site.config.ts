@@ -273,7 +273,7 @@ export const siteConfig: SiteConfig = {
   mission:
     'The LSHI mission is to help Laramie seniors stay strong, mobile and independent. The program is grounded in scientific research demonstrating the benefits of progressive resistance training for older adults, including improved muscular strength, preservation of bone density, reduced risk factors for falls, improved brain health, and greater physical independence and overall health.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
-  donationUrl: 'https://www.gofundme.com/f/stronger-seniors-brighter-tomorrows',
+  donationUrl: 'https://www.zeffy.com/en-US/donation-form/laramie-senior-health-initiative',
   volunteerUrl: '',
   description:
     'The LSHI mission is to help Laramie seniors stay strong, mobile and independent. The program is grounded in scientific research demonstrating the benefits of progressive resistance training for older adults, including improved muscular strength, preservation of bone density, reduced risk factors for falls, improved brain health, and greater physical independence and overall health.',
