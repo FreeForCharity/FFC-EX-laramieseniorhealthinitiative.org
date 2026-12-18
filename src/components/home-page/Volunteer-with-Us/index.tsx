@@ -42,10 +42,10 @@ const index = () => {
         )}
 
         <Image
-          src={assetPath('/Images/Volunteer-with-Us.png')}
+          src={assetPath('/Images/Volunteer-with-Us.webp')}
           alt={`Volunteer with ${siteConfig.name}`}
-          width={1083}
-          height={607}
+          width={1081}
+          height={605}
           className="mx-auto mt-[40px]"
           loading="lazy"
         ></Image>
