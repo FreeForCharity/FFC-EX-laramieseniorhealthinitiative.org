@@ -90,7 +90,7 @@ const ProgramDetails = () => {
           <p className="mt-[16px] text-center text-[1rem] italic lato-font">{d.support.taxNote}</p>
           <p className="mt-[16px] text-center text-[1.125rem] lato-font">
             <Link href="/flyers" className="underline font-[600]">
-              See and share our flyers
+              See and share our flyer
             </Link>
           </p>
         </div>
