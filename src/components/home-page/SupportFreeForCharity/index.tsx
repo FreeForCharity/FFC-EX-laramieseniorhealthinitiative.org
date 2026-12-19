@@ -64,7 +64,7 @@ const Index = () => {
                 : `By donating you help drive ${siteConfig.name}'s mission and help members achieve tangible results from strength training.  `}
             </p>
             <p className="mb-[20px] font-[400] text-[1.5625rem] leading-[150%] tracking-[0] text-center lg:text-left lato-font">
-              `Deb's Story: Diagnosed with osteoporosis in 2023, Deb began weight training. Her femoral neck T-score improved from -3.0 in 2023 to -2.1 in 2026. Her cholesterol and triglycerides are now in a healthy range, and her cardiologist told her to keep doing what she is doing.`
+              Deb's Story: Diagnosed with osteoporosis in 2023, Deb began weight training. Her femoral neck T-score improved from -3.0 in 2023 to -2.1 in 2026. Her cholesterol and triglycerides are now in a healthy range, and her cardiologist told her to keep doing what she is doing.
             </p>
             {/* Illustrated filler image until the charity supplies its own photo */}
             <div className="w-full flex justify-center lg:justify-end">
