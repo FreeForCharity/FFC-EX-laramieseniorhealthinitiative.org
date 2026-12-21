@@ -38,6 +38,17 @@ describe('SupportFreeForCharity', () => {
     expect(container.textContent).not.toMatch(/Domain, Website, and other services/)
   })
 
+  it("shows Deb's Story on a charity site and hides it on the supporter site", () => {
+    asCharitySite()
+    const { container, unmount } = render(<Support />)
+    expect(container.textContent).toContain("Deb's Story:")
+    unmount()
+
+    asSupporterSite()
+    const supporter = render(<Support />)
+    expect(supporter.container.textContent).not.toContain("Deb's Story")
+  })
+
   // FreeForCharity/FFC-Cloudflare-Automation#1391: integrations.zeffyDonationUrl
   // is the supporting organization's endowment form. A charity site embedding
   // it would collect donations to another organization under its own name.

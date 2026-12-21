@@ -61,7 +61,7 @@ const Index = () => {
             <p className="mb-[20px] font-[400] text-[1.5625rem] leading-[150%] tracking-[0] text-center lg:text-left lato-font">
               {isSupportingOrgSite()
                 ? 'By donating you help drive our mission and allow us to support more charities with our Domain, Website, and other services.'
-                : `By donating you help drive ${siteConfig.name}'s mission and help members achieve tangible results from strength training.  `}
+                : `By donating you help drive ${siteConfig.name}'s mission and help members achieve tangible results from strength training.`}
             </p>
             {!isSupportingOrgSite() && (
               <p className="mb-[20px] font-[400] text-[1.5625rem] leading-[150%] tracking-[0] text-center lg:text-left lato-font">
