@@ -57,23 +57,16 @@ const Index = () => {
 
         <div className="flex items-center flex-col lg:flex-row gap-[40px] lg:gap-[20px]">
           {/* Left side: Description and pointing hands image */}
-          <div className="flex flex-col w-full lg:w-[50%]">
-            <p className="mb-[20px] font-[400] text-[1.5625rem] leading-[150%] tracking-[0] text-center lg:text-left lato-font">
-              {isSupportingOrgSite()
-                ? 'By donating you help drive our mission and allow us to support more charities with our Domain, Website, and other services.'
-                : `By donating you help drive ${siteConfig.name}'s mission and help members achieve tangible results from strength training.`}
-            </p>
-            {!isSupportingOrgSite() && (
-              <p className="mb-[20px] font-[400] text-[1.1rem] leading-[150%] tracking-[0] text-center lg:text-left lato-font">
-                Deb&apos;s Story: Diagnosed with osteoporosis in 2023, Deb began weight training.
-                Her femoral neck T-score improved from -3.0 in 2023 to -2.1 in 2026. Her cholesterol
-                and triglycerides are now in a healthy range, and her cardiologist told her to keep
-                doing what she is doing.
+          <div className="flex flex-col w-full lg:w-[50%] items-center lg:items-end">
+            <div className="w-full max-w-[500px] flex flex-col items-center">
+              <p className="mb-[20px] font-[400] text-[1.2rem] leading-[150%] tracking-[0] text-center lato-font">
+                {isSupportingOrgSite()
+                  ? 'By donating you help drive our mission and allow us to support more charities with our Domain, Website, and other services.'
+                  : `By donating you help drive ${siteConfig.name}'s mission and help members achieve tangible results from strength training.`}
               </p>
-            )}
-            {/* Illustrated filler image until the charity supplies its own photo */}
-            <div className="w-full flex justify-center lg:justify-end">
-              <div className="relative w-full max-w-[400px] aspect-[578/386]">
+
+              {/* Illustrated filler image until the charity supplies its own photo */}
+              <div className="relative w-full aspect-[578/386]">
                 <Image
                   src={assetPath('/Images/support-free-for-charity.webp')}
                   alt={`Support ${siteConfig.name}`}
@@ -87,14 +80,21 @@ const Index = () => {
 
           {/* Right side: the supporter's embedded Zeffy form, or a Donate link */}
           <div className="w-full lg:w-[50%] flex flex-col items-center gap-[16px]">
+            {!isSupportingOrgSite() && (
+              <p className="w-full max-w-[500px] ... text-[1.2rem] text-center lato-font mb-10">
+                Deb&apos;s Story: Diagnosed with osteoporosis in 2023, Deb began weight training.
+                Her femoral neck T-score improved from -3.0 in 2023 to -2.1 in 2026. Her cholesterol
+                and triglycerides are now in a healthy range, and her cardiologist told her to keep
+                doing what she is doing.
+              </p>
+            )}
+
             {embedUrl ? (
               <div
                 className="relative w-full max-w-[500px] h-[600px] bg-white rounded-lg shadow-lg overflow-hidden"
                 role="region"
                 aria-label="Donation form"
               >
-                {/* CSS-only loading placeholder; the transparent Zeffy iframe
-                    paints over it once the form loads. Purely decorative. */}
                 <div
                   className="absolute inset-0 animate-pulse bg-gray-100 pointer-events-none motion-reduce:animate-none"
                   aria-hidden="true"
@@ -114,13 +114,13 @@ const Index = () => {
                 </a>
               )
             )}
-            {/* The charity's donation page is still to come: say so, as plain
-                text, next to the email fallback (see PendingField). */}
-            {!embedUrl && donationPending && (
-              <PendingNote className="text-center text-[1.125rem] text-gray-700 lato-font" />
-            )}
           </div>
         </div>
+        {/* The charity's donation page is still to come: say so, as plain
+                text, next to the email fallback (see PendingField). */}
+        {!embedUrl && donationPending && (
+          <PendingNote className="text-center text-[1.125rem] text-gray-700 lato-font" />
+        )}
       </div>
     </div>
   )

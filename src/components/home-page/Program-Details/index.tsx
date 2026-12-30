@@ -49,7 +49,11 @@ const ProgramDetails = () => {
             <h3 className="text-[1.5rem] font-[500] leading-[120%] mb-[12px] text-[#2B627B] faustina-font">
               Community Need
             </h3>
-            <p className="text-[1.125rem] leading-[150%] lato-font">{d.communityNeed}</p>
+            <ul className="list-disc pl-[22px] text-[1.125rem] leading-[150%] lato-font">
+              {d.communityNeed.lines.map((line, i) => (
+                <li key={line}>{line}</li>
+              ))}
+            </ul>
           </div>
           <div className="rounded-[20px] bg-[#FDF4E3] p-[24px]">
             <h3 className="text-[1.5rem] font-[500] leading-[120%] mb-[12px] text-[#2B627B] faustina-font">
@@ -57,7 +61,7 @@ const ProgramDetails = () => {
             </h3>
             <p className="text-[1.125rem] font-[700] leading-[150%] lato-font">{d.funding.total}</p>
             <ul className="list-disc pl-[22px] text-[1.125rem] leading-[150%] lato-font">
-              {d.funding.lines.map((line) => (
+              {d.funding.lines.map((line, i) => (
                 <li key={line}>{line}</li>
               ))}
             </ul>
