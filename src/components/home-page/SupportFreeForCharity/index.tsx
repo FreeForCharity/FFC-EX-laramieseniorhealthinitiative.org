@@ -68,7 +68,7 @@ const Index = () => {
               {/* Illustrated filler image until the charity supplies its own photo */}
               <div className="relative w-full aspect-[578/386]">
                 <Image
-                  src={assetPath('/Images/support-free-for-charity.jpg')}
+                  src={assetPath('/Images/support-free-for-charity.webp')}
                   alt={`Support ${siteConfig.name}`}
                   fill
                   className="object-contain"
