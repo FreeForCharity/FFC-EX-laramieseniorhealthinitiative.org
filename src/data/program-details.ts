@@ -19,7 +19,7 @@ export type ProgramDetails = {
   /** Optional photo; wrap its path in assetPath(). */
   photo?: { src: string; alt: string; width: number; height: number }
   highlights: ProgramHighlight[]
-  communityNeed: string
+  communityNeed: { lines: string[] }
   funding: {
     /** e.g. "Annual funding need: $30,000" */
     total: string
@@ -63,15 +63,19 @@ export const programDetails: ProgramDetails | null = {
       text: 'Many members have shown improvements in muscle mass, muscular strength, bone density, cardiovascular health, and other health indicators.',
     },
   ],
-  communityNeed:
-    'An established and successful program operating for nearly three years, LSHI serves approximately 30 to 40 older adults. Many seniors avoid traditional gyms because they lack guidance, fear injury, feel intimidated, or need accountability and support.',
+  communityNeed: {
+    lines: [
+      'An established and successful program operating for nearly three years, LSHI serves approximately 30 to 50 older adults. ',
+      'Many seniors avoid traditional gyms because they lack guidance, fear injury, feel intimidated, or need accountability and support.',
+    ],
+  },
   funding: {
     total: 'Annual funding need: $30,000',
     lines: [
-      'Gym rental and equipment purchases: $20,000',
-      'Two trained coaches: $8,400',
-      'Estimated program administration fees: $1,600',
-      'Cost per participant: $14 to $19 per week',
+      'Gym rental and equipment purchases: $15,720',
+      'Trained coaches: $14,280',
+      'Cost per participant: $12 to $19 per week',
+      'Yearly in-kind costs totaling $10,215 — covering bookkeeping, accounting, grant writing, website maintenance, and one coach — are not included in the funding request',
     ],
   },
   support: {
